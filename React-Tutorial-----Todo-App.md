@@ -5,7 +5,7 @@ npx create-react-app react-tutorial-todoapp
 
 ## uuid install
 同じidなどが追加された場合に通常は重複エラーが出るが、
-uuidを使用することで別の値として保存されるようになり、エラーが出ないパッケージ
+uuidを使用することで別の値として保存されるようになり、エラーが出ない
 
 ①ターミナルで以下コマンド
 ```
