@@ -12,7 +12,7 @@ uuidを使用することで別の値として保存されるようになり、�
 npm install uuid
 ```
 
-②importして、使用したいidの部分書き換え
+②使用したいページでimportして、使用したいidの部分書き換え
 ```
 import { v4 as uuidv4 } from 'uuid';
 
